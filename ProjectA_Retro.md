@@ -1,4 +1,5 @@
-Note 06 21 2021 12:25 PM
+[Back To Home](https://github.com/210614-JavaFS/Amplifire-Phoenix/wiki)
+Date: 06_21_2021 12:25 PM
 
 cohesive:
 input output were variant, should be consistence
@@ -27,3 +28,5 @@ Next team lead: ???
 
 June reflection as team lead:
 git not know where to put code in a conflict
+
+[Back To Home](https://github.com/210614-JavaFS/Amplifire-Phoenix/wiki)
