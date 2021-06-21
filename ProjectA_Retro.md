@@ -10,6 +10,7 @@
 
 <br>what's not copy and pasting?
 <br>we should ask for details
+<br>Ask Tim for clarification details before speculating and possibly reading too much/ little into project requirements
 
 <br>flex time:
 <br>look notes
@@ -29,7 +30,7 @@
 <br>June reflection as team lead:
 <br>git not know where to put code in a conflict
 
-<br>Possible further discussion Quesion: (feel free to edit)
+<br>Possible further discussion Questions: (feel free to edit)
 <br>1. Use wiki to take backlog
 <br>2. Next team lead nomination
 
