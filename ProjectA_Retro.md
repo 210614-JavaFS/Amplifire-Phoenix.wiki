@@ -1,10 +1,11 @@
-Try to do kanban
+Note 06 21 2021 12:25 PM
 
 cohesive:
 input output were variant, should be consistence
 variant in spacing
 need to have meeting to correct output, complete early so we can do it
 code together some time.  adjust meet time by time zone.  meet after section.
+Try to do kanban
 
 what's not copy and pasting?
 we should ask for details
