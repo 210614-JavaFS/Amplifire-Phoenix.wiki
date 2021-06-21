@@ -29,4 +29,8 @@
 <br>June reflection as team lead:
 <br>git not know where to put code in a conflict
 
+<br>Possible further discussion Quesion: (feel free to edit)
+<br>1. Use wiki to take backlog
+<br>2. Next team lead nomination
+
 <br>[Back To Home](https://github.com/210614-JavaFS/Amplifire-Phoenix/wiki)
