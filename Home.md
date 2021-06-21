@@ -1,2 +1,3 @@
-Welcome to the Amplifire-Phoenix wiki!
+Welcome to the Amplifire-Phoenix wiki! <br>
+<br>Retrospective Meeting Notes:
 <br>[ProjectA_Retro](https://github.com/210614-JavaFS/Amplifire-Phoenix.wiki.git)
