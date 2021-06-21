@@ -1,32 +1,32 @@
 [Back To Home](https://github.com/210614-JavaFS/Amplifire-Phoenix/wiki) 
 <br> Date: 06_21_2021 12:00 PM
 
-cohesive:
-input output were variant, should be consistence
-variant in spacing
-need to have meeting to correct output, complete early so we can do it
-code together some time.  adjust meet time by time zone.  meet after section.
-Try to do kanban
+<br>cohesive:
+<br>input output were variant, should be consistence
+<br>variant in spacing
+<br>need to have meeting to correct output, complete early so we can do it
+<br>code together some time.  adjust meet time by time zone.  meet after section.
+<br>Try to do kanban
 
-what's not copy and pasting?
-we should ask for details
+<br>what's not copy and pasting?
+<br>we should ask for details
 
-flex time:
-look notes
+<br>flex time:
+<br>look notes
 
-presentation:
-need practice, be careful with questions, say something nice about everyone no exception for individual person
-phase things positively
+<br>presentation:
+<br>need practice, be careful with questions, say something nice about everyone no exception for individual person
+<br>phase things positively
 
-struggle in time managements
+<br>struggle in time managements
 
-Project B:
-new team lead: Dylan
-Finish Tuesday, merging done Wednesday, finalizing Thursday, 
+<br>Project B:
+<br>new team lead: Dylan
+<br>Finish Tuesday, merging done Wednesday, finalizing Thursday, 
 
-Next team lead: ???
+<br>Next team lead: ???
 
-June reflection as team lead:
-git not know where to put code in a conflict
+<br>June reflection as team lead:
+<br>git not know where to put code in a conflict
 
-[Back To Home](https://github.com/210614-JavaFS/Amplifire-Phoenix/wiki)
+<br>[Back To Home](https://github.com/210614-JavaFS/Amplifire-Phoenix/wiki)
