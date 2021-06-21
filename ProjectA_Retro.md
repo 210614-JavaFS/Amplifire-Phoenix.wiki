@@ -2,7 +2,7 @@
 <br> Date: 06_21_2021 12:00 PM
 
 <br>cohesive:
-<br>input output were variant, should be consistence
+<br>input output were variant, should be consistent
 <br>variant in spacing
 <br>need to have meeting to correct output, complete early so we can do it
 <br>code together some time.  adjust meet time by time zone.  meet after section.
