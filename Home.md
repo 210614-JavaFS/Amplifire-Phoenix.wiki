@@ -1,11 +1,7 @@
-<pre>
-Welcome to the Amplifire-Phoenix wiki!
+Welcome to the Amplifire-Phoenix wiki!<br>
 
-Retrospective Meeting Notes:
-</pre><pre>
-[projectA_Retro](https://github.com/210614-JavaFS/Amplifire-Phoenix/wiki/ProjectA_Retro)
+<br>Retrospective Meeting Notes:
+<br>[projectA_Retro](https://github.com/210614-JavaFS/Amplifire-Phoenix/wiki/ProjectA_Retro)
 
-Project Backlog:
-Project B:
-
-</pre>  
+<br>Project Backlog:
+<br>Project B:
