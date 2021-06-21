@@ -1,5 +1,5 @@
-[Back To Home](https://github.com/210614-JavaFS/Amplifire-Phoenix/wiki)
-Date: 06_21_2021 12:25 PM
+[Back To Home](https://github.com/210614-JavaFS/Amplifire-Phoenix/wiki) 
+<br> Date: 06_21_2021 12:00 PM
 
 cohesive:
 input output were variant, should be consistence
