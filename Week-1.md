@@ -33,3 +33,12 @@ We are looking forward this week's material.
 No blockers today.
 
 ----------------------------------------------------------------------------------------------
+### Tuesday Standups:
+
+Aaron - Did Kanban board for his project
+June - did Kanban board for project and attempted making classes
+Dylan - Get started on Kanban board. try to figure
+Michael - ditto
+Rose - Try to figure out how to do project
+Jose - Will get started on project
+Javier - Reviewed the notes and did a little bit of the project.
