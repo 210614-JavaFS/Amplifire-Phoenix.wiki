@@ -4,6 +4,11 @@
 2.Rose:
 
 3.June:
+Make Kanban board and get idea of how to do this project
+Work on boilerplate stuff and make classes
+Add Logging & Finish up boilerplate 
+Finish any classes that need to be made and test if everything works as intended.
+
 
 4.Jose:
 
