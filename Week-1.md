@@ -55,3 +55,14 @@ Jose - Will get started on project
 Javier - Reviewed the notes and did a little bit of the project.
 
 ***
+
+--------------------------------------------------------------------
+### Wednesday Standups:
+
+June: Went over study guide and wrote down stuff that's not explicitly set, watch some videos and practiced java.
+Dylan: Went over study guide, watch videos to prepare for project, took notes. Plan to keep studying for the one on ones.
+Jose: Went over the study guide, today plans on continuing preparing using the study guide
+Rose: study from the study guide.
+Aaron: Went over study guide and prepare for the one on ones.
+Javier: Went over study guide and prepared a document to facilitate studying the material.
+Michael: Went over study notes and got ready for one on ones.
