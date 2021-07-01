@@ -72,3 +72,20 @@ Aaron: Went over study guide and prepare for the one on ones.
 Javier: Went over study guide and prepared a document to facilitate studying the material.
 
 Michael: Went over study notes and got ready for one on ones.
+
+
+***
+
+Dylan - Yesterday made the video game project and studied for a little bit and try to figure out what we're doing today
+
+Michael - did the in class work, used the study guide. Today will try yto get more prepared for the one on one
+
+Rose - Followed along with class work, and studied for one on one. Today will do one on one
+
+Javier - Followed along with the class project, worked on the study guide some more, and did some studying.
+
+June - Didn't follow along, just watched. Did a little bit of the project 0
+
+Aaron - Followed the classwork and studied for the one on one
+
+Jose - Also followed the classwork and studied
