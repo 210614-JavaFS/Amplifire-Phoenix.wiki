@@ -56,7 +56,6 @@ Javier - Reviewed the notes and did a little bit of the project.
 
 ***
 
---------------------------------------------------------------------
 ### Wednesday Standups:
 
 June: Went over study guide and wrote down stuff that's not explicitly set, watch some videos and practiced java.
@@ -75,7 +74,7 @@ Michael: Went over study notes and got ready for one on ones.
 
 
 ***
-
+### Thursday Standup
 Dylan - Yesterday made the video game project and studied for a little bit and try to figure out what we're doing today
 
 Michael - did the in class work, used the study guide. Today will try yto get more prepared for the one on one
