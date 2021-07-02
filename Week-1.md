@@ -88,3 +88,19 @@ June - Didn't follow along, just watched. Did a little bit of the project 0
 Aaron - Followed the classwork and studied for the one on one
 
 Jose - Also followed the classwork and studied
+
+***
+### Friday Standup
+Dylan - Spent majority of day studying. Feels he could have worded his answers better. 
+
+Michael - Yesterday had one on one. Feels he could have done better and plans to work on the project during the weekend.
+
+Rose - Studied for the one on one. Today is her one on one and will start on her project today.
+
+Javier - Studied yesterday for one on one. Had his one on one with Tim. Today will work on the project while people are on their one on ones. 
+
+June - Yesterday worked all day on the project, managed to fix the test problem in her code. 
+
+Aaron - Learned some java concepts will try to work today on the project.
+
+Jose - Studied for the one on one. Will try to work on the project today.
