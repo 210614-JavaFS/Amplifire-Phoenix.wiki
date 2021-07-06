@@ -1,3 +1,10 @@
+Week 2
+
+
+***
+
+Monday Standups
+
 Dylan - Friday finished 1-1s, went over the AWS stuff on friday. Worked on project. Today I will prepare for the QC and the quiz
 
 June - Did my one on one, finished some functionality in the project (Got logging in and account creation done)
