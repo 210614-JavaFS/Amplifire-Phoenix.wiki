@@ -35,3 +35,22 @@ Jose - Yesterday did QC stuff, today I will work on the project. No blockers
 Javier - Yesterday did the QC, hackerrank, and the quiz. All in all we did pretty good in the QC.Worked on the project yesterday: got account creation done. Today I will keep working on it, hopefully get database stuff done like logging in. No blockers so far.
 
 Michael - Yesterday did the QC, quiz and the hackerrank. Made some more progress on the project. Figured out the stuff on the logging in, and today I will work on the project.
+
+
+***
+## Thursday Standups
+
+Dylan - Yesterday went over sql, practiced some dbeaver. Worked on the project afterwards. Today going to go over more SQL stuff and hopefully learn how to incorporate it into our project
+
+June - Went over postgres and dbeaver. I created some tables for my project 0. I worked on my project a little, but not as much as I'd like.
+
+Rose - Yesterday did not go as intended. Returned when Tim was talking about postgres. Worked on project yesterday, today will probably not be the most productive day because of family. 
+
+Javier - Yesterday worked on SQL.  I've had some previous experience with it, but it was a good refresher. Today I will be working on the project and trying to figure out how to do the database things. 
+
+Aaron - Yesterday we learned SQL, today, thanks to my sleep schedule returning to normal, I will be more productive and hopefully learn how to connect SQL to our project
+
+Michael - Yesterday we went over SQL. Yesterday I didn't have as much progress in the project as I'd like. 
+Blocker: I was having trouble figuring out transactions.
+
+Jose - Yesterday learning SQL was kinda fun. Worked a little on the project. No blockers
