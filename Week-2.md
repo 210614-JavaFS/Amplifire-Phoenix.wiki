@@ -26,7 +26,7 @@ Jose - Finally started my project over the weekend. I will be working on it cont
 Dylan - Yesterday had the QCs, did the hackerrank challenge.
 Today I will make some index cards and work on my project
 
-June - Did the QC and hakerrank
+June - Did the QC and Hackerrank things yesterday. Got a lot of the base functionality done, just a few minor things need to be added. Today I hope to get those done and learn whatever we are doing today
 
 Aaron - Did all the stuff dylan mentioned, this morning I worked on my project and will work on it some more today. No blockers.
 
