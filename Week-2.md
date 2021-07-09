@@ -54,3 +54,20 @@ Michael - Yesterday we went over SQL. Yesterday I didn't have as much progress i
 Blocker: I was having trouble figuring out transactions.
 
 Jose - Yesterday learning SQL was kinda fun. Worked a little on the project. No blockers
+
+***
+## Friday Standup
+
+Dylan - Learned some stuff about SQL. Today we will learn more stuff
+
+Aaron - learned some stuff about SQL and JDBC
+
+Michael - I'm setting a personal deadline for the project to be Monday. I also plan on doing some review over the weekend
+
+Javier - yesterday I started working on my database and on my project. No blockers
+
+June - Yesterday we learned more stuff about SQL, triggers and functions and the like. We also learned how to connect Java to our databases through JDBC. 
+
+Jose - Yesterday I learned the functions for SQL. I plan on working on the project, though no detailed plan beyond that. No blockers
+
+Rose - Yesterday we learned about PostgreSQL we also learned about JDBC. I worked on some of the project and there have no blockers.
