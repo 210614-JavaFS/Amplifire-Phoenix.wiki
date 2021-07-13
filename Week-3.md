@@ -13,3 +13,21 @@ June - Finished most of the project, I just need to add a lot of the bank accoun
 Jose - Worked on the project, just need to add some more functionality. No blockers
 
 Michael - On a very similar page as everyone else, I worked on my project over the weekend and but didn't study as much
+
+***
+## Tuesday Standup
+
+Aaron - yesterday we worked on the quiz and one on ones. Today I'll be working on my project
+
+Rose - I took the quiz, solved the hackerrank problem. I worked more on the project. Tim helped me with my blockers. I am going to try and finish up my project
+
+Dylan - Yesterday I worked on my project, did the quiz, one on one and the hackerrank. I need to finish up my project, though I'm not too far off from finishing.
+
+June - Like all of you I did the 1 on 1s, did the quiz, did the hackerrank. Worked on my project yesterday and almost have it done. I did run into a blocker where I could not access the serial 
+
+Jose - Worked a bit on the project yesterday. Still have some left to do. No blockers.
+
+Javier - Yesterday 1-1s were good. It was fairly easy. I worked on my project throughout the day. I still have a little bit left. I'll definitely be able to finish it today. I need to attempt some testing. No blockers so far.
+
+Michael - Yesterday I did the one on one, I thought I did better than last time. I didn't do as well on the quiz. The time pressure for the project is really starting to get to me for this project. No Blockers
+
