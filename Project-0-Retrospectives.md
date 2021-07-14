@@ -17,3 +17,7 @@ Work on: Time management. Cramming in 3 days was not ideal.
 * June: 
   * Went well: I got everything done. All of the requirements and things that I would like. I felt like I had good time management, worked very evenly over the course of two weeks. 
   * What didn't: I should've learned a lot of the things sooner. Since I didn't know how to do JDBC stuff until friday, it felt like I had so much more work over fewer days.
+
+* Javier:
+  * Went well: Finishing the project help me build a better understanding of DAO design pattern and how to build my application around it. 
+  *Work on: As I couldn't implement Unit Testing I'll work on adding Unit tests so I can practice. In the future this can be prevented by TDD. 
