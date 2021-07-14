@@ -31,3 +31,18 @@ Javier - Yesterday 1-1s were good. It was fairly easy. I worked on my project th
 
 Michael - Yesterday I did the one on one, I thought I did better than last time. I didn't do as well on the quiz. The time pressure for the project is really starting to get to me for this project. No Blockers
 
+***
+## Wednesday
+
+Aaron - 
+
+Rose - 
+
+Dylan - 
+Jose - 
+
+Javier - 
+
+Michael - 
+
+June - 
