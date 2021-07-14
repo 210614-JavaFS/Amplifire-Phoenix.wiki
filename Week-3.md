@@ -36,7 +36,7 @@ Michael - Yesterday I did the one on one, I thought I did better than last time.
 
 Aaron - 
 
-Rose - 
+Rose - Finished my project and got it on github. Today I will be working on my presentation and powerpoint.
 
 Dylan -
  
