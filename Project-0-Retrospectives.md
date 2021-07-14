@@ -12,7 +12,7 @@ Retrospective
   * What could be improved: Time management, Procrastination, afraid to ask questions to peers and trying to do everything on my own, irresponsibility that caused loss of files at most crucial time, focus
 
 * Jose: Went well: I got most of the functionality. It connects to the DB. 
-Work on: Time management. Cramming in 3 days.
+Work on: Time management. Cramming in 3 days was not ideal.
 
 * June: 
   * Went well: I got everything done. All of the requirements and things that I would like. I felt like I had good time management, worked very evenly over the course of two weeks. 
