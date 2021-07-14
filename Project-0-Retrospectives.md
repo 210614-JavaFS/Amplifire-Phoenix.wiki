@@ -20,4 +20,4 @@ Work on: Time management. Cramming in 3 days was not ideal.
 
 * Javier:
   * Went well: Finishing the project help me build a better understanding of DAO design pattern and how to build my application around it. 
-  *Work on: As I couldn't implement Unit Testing I'll work on adding Unit tests so I can practice. In the future this can be prevented by TDD. 
+  * Work on: As I couldn't implement Unit Testing I'll work on adding Unit tests so I can practice. In the future this can be prevented by TDD. 
