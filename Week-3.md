@@ -47,3 +47,16 @@ Javier -
 Michael - 
 
 June - 
+
+***
+## Thursday Standup
+
+June - yesterday I presented my project, and learned some Bootstrap and javascript.
+
+Aaron - Yesterday I presented my project and learned some bootstrap and javascript. Today we'll be learning more front-end things
+
+Dylan - As Aaron said, we presented our projects and learned some javascript and some bootstrap. 
+
+Javier - Same as Dylan and Aaron, did the presentation and learned some javascript and some bootstrap. 
+
+Rose - I learned some javascript and bootstrap and did my presentation yesterday. Today I will be learning some more front-end development things.
