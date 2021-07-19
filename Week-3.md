@@ -60,3 +60,16 @@ Dylan - As Aaron said, we presented our projects and learned some javascript and
 Javier - Same as Dylan and Aaron, did the presentation and learned some javascript and some bootstrap. 
 
 Rose - I learned some javascript and bootstrap and did my presentation yesterday. Today I will be learning some more front-end development things.
+
+***
+## Friday
+
+Dylan - Yesterday I took notes on the lecture. Today I'll do the assesment and peer review code. 
+
+June -  Yesterday I took notes. I plan to do assessment and peer review
+
+Javier - I started reviewing the Java stuff form training. I took a look at the spread operator, looked at the destructuring. I need to do the coding challenge today and try to get the peer review out of the way. No blockers
+
+Rose - Yesterday we learned about javascript and took the assessment. Today I'll do the hackerrank challenge and the peer review. No blockers
+
+Jose - Javascript seemed a bit more confusing than anticipated yesterday. I did some practice SQL on the resources that Aaron sent. It was really useful. Today I'm going to do the peer review so I can relax over the weekend.
