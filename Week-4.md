@@ -28,7 +28,7 @@ Jose - Yesterday we did the 1-1s, and the QC. Today I might look at the project.
 
 Dylan - Didn't do much except for take notes and watch the lecture. Didn't do much else outside that. No blocker. Today will be more lecturing and notes
 
-June - Yesterday I did a little bit of the project. Did some basic HTML only to find I didn't know as much as I thought I did
+June - Yesterday I did a little bit of the project. Did some basic HTML only to find I didn't know as much as I thought I did. I
 
 Javier - yesterday I rewatched the training video because I wanted to redo the servlets and sessions part. I basically redid the project with Tim yesterday. Hopefully I can work more on the project today and get it to be more responsive. No blockers
 
