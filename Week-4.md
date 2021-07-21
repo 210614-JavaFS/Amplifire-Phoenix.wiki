@@ -22,3 +22,16 @@ Rose - Yesterday I did all my evaluations, worked on hackerrank, did the quiz, d
 June - Like Rose said, we did all the evaluations yesterday. I did alright with the QC, but I could have done better. Yesterday I worked on the basic HTML and drew out how I want the website to vaguely look like. Today I will try to finish that up and work on some
 
 Jose - Yesterday we did the 1-1s, and the QC. Today I might look at the project.
+
+***
+## Wednesday Standups
+
+Dylan - Didn't do much except for take notes and watch the lecture. Didn't do much else outside that. No blocker. Today will be more lecturing and notes
+
+June - Yesterday I did a little bit of the project. Did some basic HTML only to find I didn't know as much as I thought I did
+
+Javier - yesterday I rewatched the training video because I wanted to redo the servlets and sessions part. I basically redid the project with Tim yesterday. Hopefully I can work more on the project today and get it to be more responsive. No blockers
+
+Jose - Yesterday I tried going over the notes because I wanted to start the project but I didn't know where to start. So i tried looking at the notes to help and, it really didn't help.
+
+Rose - Yesterday I listened to Tim and took notes, finally got my postman to work. I wasn't sure if the way Tim was designing the webpage is how he wanted us to design our project.
