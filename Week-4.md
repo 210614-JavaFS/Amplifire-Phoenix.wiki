@@ -35,3 +35,14 @@ Javier - yesterday I rewatched the training video because I wanted to redo the s
 Jose - Yesterday I tried going over the notes because I wanted to start the project but I didn't know where to start. So i tried looking at the notes to help and, it really didn't help.
 
 Rose - Yesterday I listened to Tim and took notes, finally got my postman to work. I wasn't sure if the way Tim was designing the webpage is how he wanted us to design our project.
+
+ ***
+## Thursday Standups
+
+Rose - Listened to TIm's lecture, took notes. Last night I set up my databases for the project. I can't think of any blockers
+
+Jose - Yesterday I watched over the video again. I felt like I was getting left behind during the lecture, so I had to rewatch
+
+Javier - Learned the front-end controller, I learned a lot yesterday and got a good clear idea of what's going to go on with the project. I have had some experience with sessions, but not with java so that was good to learn. I was also a bit familiar with RESTFUL design because of some api's, but I'm unsure if those api's made it easier. Today I will be working on my project.
+
+June - Yesterday I spent most of the day trying to get Tomcat to work in the IDE, I finally found the solution, but as a result I couldn't follow along during class. I will have to rewatch yesterday and the day before's lectures in order to catch up and get a better idea of what I should do for the project.
