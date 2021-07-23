@@ -46,3 +46,16 @@ Jose - Yesterday I watched over the video again. I felt like I was getting left 
 Javier - Learned the front-end controller, I learned a lot yesterday and got a good clear idea of what's going to go on with the project. I have had some experience with sessions, but not with java so that was good to learn. I was also a bit familiar with RESTFUL design because of some api's, but I'm unsure if those api's made it easier. Today I will be working on my project.
 
 June - Yesterday I spent most of the day trying to get Tomcat to work in the IDE, I finally found the solution, but as a result I couldn't follow along during class. I will have to rewatch yesterday and the day before's lectures in order to catch up and get a better idea of what I should do for the project.
+
+ ***
+## Friday Standups
+
+Dylan - Blocker: My computer has not been working good.
+
+Rose - Yesterday I fell behind quite a bit because my internet was running slowly today
+
+Jose - I also started to fall behind because I ran into the storage capacity for my dual-booted mac.
+
+June - Yesterday I ended up doing more chores than I anticipated and it left me with little time to do any real work so I didn't get to truly get started with my project. Today I'll be getting started with that and rewatching old videos to refresh over the basics of front-end development
+
+Javier - I got a little bit of my project done, I have the HTML, some CSS and a little bit of Javascript.
