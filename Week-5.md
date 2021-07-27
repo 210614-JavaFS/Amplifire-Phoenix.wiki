@@ -9,3 +9,16 @@ Rose - I got some of my project done, but not as much as I'd hope to. I got a lo
 Javier - spent the weekend doing some of the project, working on the front-controllers, models, services. I need to do a bit more work on the front end, as I only have a couple static pages in my server.
 
 Jose - Saturday I got a new laptop, so i spent a lot of my day like Dylan trying to get a lot of the work programs and things downloaded again. Sunday I worked on the project and studied, but not nearly as much as I needed
+
+ ***
+## Tuesday Standups
+
+June - Yesterday we had all the assessments. I worked more on the project and got most of the functionality relating to employees done. Forms automatically show themselves now, and there is the ability to create new reimbursement requests. I just need to create a front-end for it.
+
+Dylan - QC, 1-1, hackerrank challenge test. I had to go and redownload Node.js
+
+Rose - Yesterday did the hackerrank challenge, did the quiz, had the QC. No blockers
+
+Jose - Yesterday just assessments, then I worked on my project a bit. now that we've talked about managers only having to accept requests I feel like that makes things easier
+
+Javier - Yesterday we did all the standard stuff - Worked on my project. Making it RESTful and today I will be working on the Employee stuff and projects.
