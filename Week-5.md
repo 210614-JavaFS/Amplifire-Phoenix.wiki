@@ -22,3 +22,13 @@ Rose - Yesterday did the hackerrank challenge, did the quiz, had the QC. No bloc
 Jose - Yesterday just assessments, then I worked on my project a bit. now that we've talked about managers only having to accept requests I feel like that makes things easier
 
 Javier - Yesterday we did all the standard stuff - Worked on my project. Making it RESTful and today I will be working on the Employee stuff and projects.
+
+***
+##Wednesday Standups
+Javier - Yesterday went through the React activity. Also worked on his project. Finishing the backend, encrypted the password. Keep working on the project and no blockers.
+
+Dylan - Worked on backend like DAOs. Plans to continue working on all of it. No blockers yet
+
+Rose - Finished the backend, working on the HTML. Plans to continue working on the JS side of the project. Had a blocker but it is resolved now
+
+Jose - Worked on the project yesterday, plans to continue doing so today. No blockers yet
