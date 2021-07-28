@@ -24,7 +24,7 @@ Jose - Yesterday just assessments, then I worked on my project a bit. now that w
 Javier - Yesterday we did all the standard stuff - Worked on my project. Making it RESTful and today I will be working on the Employee stuff and projects.
 
 ***
-##Wednesday Standups
+## Wednesday Standups
 Javier - Yesterday went through the React activity. Also worked on his project. Finishing the backend, encrypted the password. Keep working on the project and no blockers.
 
 Dylan - Worked on backend like DAOs. Plans to continue working on all of it. No blockers yet
