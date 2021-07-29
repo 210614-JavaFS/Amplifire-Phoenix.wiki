@@ -32,3 +32,16 @@ Dylan - Worked on backend like DAOs. Plans to continue working on all of it. No 
 Rose - Finished the backend, working on the HTML. Plans to continue working on the JS side of the project. Had a blocker but it is resolved now
 
 Jose - Worked on the project yesterday, plans to continue doing so today. No blockers yet
+
+ ***
+## Thursday Standups
+
+June - Worked on my project a bit, and practiced my React a bit. 
+
+Jose - Yesterday I  went over React stuff from 2 days ago. I kinda took a needed break when I heard that Monday was the new due date. No blockers
+
+Dylan - Tried to do the React stuff yesterday but then I realized I needed some more practice with Typescript and Javascript. I worked on my project, but not nearly as much as I wanted. I still want to get it done by Friday. No blockers.
+
+Rose - 
+
+Javier - 
