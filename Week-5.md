@@ -45,3 +45,16 @@ Dylan - Tried to do the React stuff yesterday but then I realized I needed some 
 Rose - 
 
 Javier - 
+
+ ***
+## Friday Standups
+
+Javier - Yesterday worked with Redux, which I'm still not 100% solid on. I watched a couple videos on it after class and i'm still a bit rocky. The syntax is just very bizzare. 
+
+June - Yesterday I worked some more on my project. Been having to translate all of the bad code into proper javascript and JSON stuff. I've been having a lot of blockers with things not working
+
+Dylan - 
+
+Rose - 
+
+Jose - 
