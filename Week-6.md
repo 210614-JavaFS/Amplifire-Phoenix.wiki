@@ -8,17 +8,6 @@ Javier - Finished the project over the weekend, helped Rose out with some proble
 
 June - I finished my project over the weekend. Luckily I didn't have to stay up all night Sunday, so I got to study a bit.
 
-
-## Tuesday Standups
-
-Dylan - Yesterday I did the QC, and  quiz and all that. I have until Thursday to finish the rest of my project, so I'm going to be working on that.
-
-Rose - Like Dylan, I have to finish my project on Thursday.
-
-Javier - 
-
-June - 
-
 ## Wednesday Standups
 
 Dylan - I plan on working on my project more today
