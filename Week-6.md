@@ -8,6 +8,18 @@ Javier - Finished the project over the weekend, helped Rose out with some proble
 
 June - I finished my project over the weekend. Luckily I didn't have to stay up all night Sunday, so I got to study a bit.
 
+## Wednesday Standups
+
+Dylan - I plan on working on my project more today
+
+Rose - I was having a blocker over lunch
+
+June - Yesterday I did QC, learned a bit of hibernate, JPA, worked on a bit of the project requirements
+
+Javier - Yesterday I reviewed my notes. I started watching a video of how Spring Boot, Hibernate, JPA and REACT work together in an application just to get a feel for how each of the tools work before we get there. I added some configuration files.
+
+Jose - I worked on Project 1 a bit, and it's been progressing. Today I plan on doing the same, as well as learning some Hibernate.
+
 ## Thursday Standups
 
 Rose - worked on the project, almost done. Also followed through with the lecture. 
