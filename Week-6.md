@@ -8,6 +8,7 @@ Javier - Finished the project over the weekend, helped Rose out with some proble
 
 June - I finished my project over the weekend. Luckily I didn't have to stay up all night Sunday, so I got to study a bit.
 
+ ***
 ## Wednesday Standups
 
 Dylan - I plan on working on my project more today
@@ -20,6 +21,7 @@ Javier - Yesterday I reviewed my notes. I started watching a video of how Spring
 
 Jose - I worked on Project 1 a bit, and it's been progressing. Today I plan on doing the same, as well as learning some Hibernate.
 
+ ***
 ## Thursday Standups
 
 Rose - worked on the project, almost done. Also followed through with the lecture. 
@@ -27,3 +29,12 @@ Rose - worked on the project, almost done. Also followed through with the lectur
 Dylan - also worked on the project
 
 Jose - worked a bit on the project, working on frontend now
+
+ ***
+## Friday Standups
+
+Dylan - Yesterday I presented my late project. I started thinking of some things I could've done differently during project 1. I need to review the material for this week, and I talked to June about some things relating to project 2
+
+Javier - Yesterday I went over the notes and practiced Spring ORM since I got a little behind during the demo. Hopefully today we can get the project started to a major extent
+
+June - Yesterday I did the example for Spring Beans, learned some Spring ORM, talked with Dylan about the project. I sorta got a game plan for how I want to approach this project, or at least how I should approach relearning my notes.
