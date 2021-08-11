@@ -12,7 +12,7 @@ Jose - Over the weekend I forgot to study since I was working on the project.
 
 
 ***
-## Tuesday Standups
+## Wednesday Standups
 
 Dylan - Yesterday we did our QCs, broke the project up into parts, learned about Spring AOP, Project, and Boot.
 
