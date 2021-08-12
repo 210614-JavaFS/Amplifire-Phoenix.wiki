@@ -23,3 +23,13 @@ June - Yesterday we did QC, learned Spring AOP and Boot. I also reviewed a bit o
 Rose - Yesterday we had QC, learned about spring modules, broke the project. Today we will be learning some more modules and hopefully do the project some.  
 
 Jose - Yesterday we had QC, I made sure to pay attention to the Spring stuff we learned. I'm not sure
+
+
+***
+## Thursday Standups
+
+Hong - Yesterday we learned Docker, I tried to make react communicate with EC2 to work, Today I'm going to keep working on project.
+
+June - got front end to connect with Trivia, 
+
+Rose - Yesterday we learned Docker, today  
