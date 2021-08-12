@@ -30,6 +30,6 @@ Jose - Yesterday we had QC, I made sure to pay attention to the Spring stuff we 
 
 Hong - Yesterday we learned Docker, I tried to make react communicate with EC2 to work, Today I'm going to keep working on project.
 
-June - got front end to connect with Trivia, 
+June - got front end to connect with Trivia API, 
 
 Rose - Yesterday we learned Docker, today  
