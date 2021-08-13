@@ -28,8 +28,8 @@ Jose - Yesterday we had QC, I made sure to pay attention to the Spring stuff we 
 ***
 ## Thursday Standups
 
-Hong - Yesterday we learned Docker, I tried to make react communicate with EC2 to work, Today I'm going to keep working on project.
+June - Yesterday we learned some Spring Data and Docker. I worked some on the frontend to get JSON from the Trivia API. I thought that was going to be backend, but it ended up being a frontend thing it seems.
 
-June - got front end to connect with Trivia API, 
+Rose - Learned about docker yesterday. I started working on the backend of the project
 
-Rose - Yesterday we learned Docker, today  
+Hong - Yesterday we learned Docker.  I was trying to get some things to work in the project, but it wasn't working. I posted about it on the discord and Tim responded so I'll have to take a look at how to fix the problem. Today I will be working on the project.
