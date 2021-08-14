@@ -33,3 +33,15 @@ June - Yesterday we learned some Spring Data and Docker. I worked some on the fr
 Rose - Learned about docker yesterday. I started working on the backend of the project
 
 Hong - Yesterday we learned Docker.  I was trying to get some things to work in the project, but it wasn't working. I posted about it on the discord and Tim responded so I'll have to take a look at how to fix the problem. Today I will be working on the project.
+
+
+***
+## Friday Standups
+
+Rose - I got my backend pretty much down, but I've been having a blocker with Tomcat again. So I might need the rest of yall to test my code
+
+Dylan - Worked a little bit on the project. I want to get enough stuff done to create a pull request. I will try to have something done and pushed tonight and finished up saturday. 
+
+June -  I had a really hard time trying to follow the third demo in class, so I'll have to review. I got a lot of the difficulty selector down, the REACT app can get JSON from the trivia api. I intend on finishing up the difficulty selector and getting the game ui done today. I had a blocker where axios kept adding a slash where there wasn't meant to be one, so I had to do a bit of a janky workaround to get it to function.
+
+Hong - I've been trying to patch a lot of the backend stuff. Trying to get Unit Testing done. I couldn't really follow the demo during lecture yesterday. 
